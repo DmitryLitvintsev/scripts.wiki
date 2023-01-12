@@ -61,7 +61,7 @@ authorize cmsprod read-write 9811 5063,9114,9247 / /dcache /dcache
 ```
 to map cmsprod to a UID. 
 
-### how to test:
+### how to test
 
 Issue a token:
 ```
