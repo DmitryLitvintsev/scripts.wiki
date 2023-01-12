@@ -69,5 +69,22 @@ Issue a token:
 htgettoken -a dwdvault.cern.ch -i cms
 ```
 Then use something like this:
+
+
 ```
+[litvinse@fnisd1 scitokens]$ ./put_itb_cms.sh
+Attempting to get token from https://dwdvault.cern.ch:8200 ... succeeded
+Storing bearer token in /run/user/8637/bt_u8637
+"storage.create:/ openid offline_access profile storage.read:/ storage.modify:/ email wlcg"
+do curl
+837787900 bytes uploaded
+
+Done put/get
+Done delete
+do gfal
+Copying file:///home/litvinse/scitokens/junk   [DONE]  after 9s                                                                                                                             
+https://cmsdcadiskitb01.fnal.gov:2880//dcache/uscmsdisk/store/test/litvinse/gfal.1673562509	DELETED
+
 ```
+
+the script is here [put_itb_cms.sh](https://github.com/DmitryLitvintsev/scripts/blob/master/bash/tokens/put_itb_cms.sh)
